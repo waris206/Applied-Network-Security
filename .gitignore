@@ -1,0 +1,19 @@
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temporary output
+*.log
+tmp/
+temp/
+
+# Packet captures can become large; keep deliberate samples only.
+*.pcap
+*.pcapng
+!**/samples/*.pcap
+!**/samples/*.pcapng
